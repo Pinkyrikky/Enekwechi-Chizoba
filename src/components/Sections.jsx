@@ -23,9 +23,9 @@ export function Work() {
             )}
             {p.status && <p className="status">{p.status}</p>}
           </div>
-          {/* .screen crops the browser bar and taskbar out of the screenshots */}
+          {/* .screen crops the browser bar and taskbar out of the older screenshots; "clean" ones are already the right shape */}
           <div className="screen">
-            <img src={p.image} alt={`Screenshot of ${p.title}`} loading="lazy" width="1920" height="1080" />
+            <img src={p.image} alt={`Screenshot of ${p.title}`} loading="lazy" className={p.clean ? "clean" : undefined} width={p.clean ? 1900 : 1920} height={p.clean ? 822 : 1080} />
           </div>
         </article>
       ))}

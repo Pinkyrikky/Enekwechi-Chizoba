@@ -2,6 +2,30 @@
 
 export const projects = [
   {
+    title: "OneSitting",
+    description:
+      "Timed mock exams for WAEC, NECO, GCE, JAMB, Post-UTME and JUPEB, with the right answer and the reason for it on every question.",
+    impact:
+      "Built the whole product: the landing page, timed exam papers, marking, progress and ranking pages, and scratch-card sign-up, with Supabase handling accounts and questions.",
+    technologies: ["React", "TypeScript", "Vite", "Supabase"],
+    image: "/onesitting.webp",
+    clean: true,
+    status: "Work in progress",
+    colour: "sky",
+  },
+  {
+    title: "Ludo",
+    description:
+      "A cheerful Ludo game for Android and iPhone. Play friends or robots of three skill levels, with mystery power-ups on the board.",
+    impact:
+      "Designed and built my first mobile game, from the game rules and robot players to the 3D-style board, animal characters and sound effects.",
+    technologies: ["React Native", "Expo", "TypeScript"],
+    image: "/ludo.webp",
+    clean: true,
+    status: "Work in progress",
+    colour: "cherry",
+  },
+  {
     title: "Scrella",
     description: "Official website for Scrella, a phone insurance company.",
     impact:
@@ -127,4 +151,4 @@ export const sweets = [
 ];
 
 // What's in the thought bubble. Click it to see the next one.
-export const thoughts = ["6 projects done", "4 happy clients", "5 cups of coffee"];
+export const thoughts = ["8 projects done", "4 happy clients", "5 cups of coffee"];

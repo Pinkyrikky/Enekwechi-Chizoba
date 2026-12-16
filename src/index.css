@@ -60,6 +60,7 @@ article .button { margin-top: 24px; }
 article:nth-of-type(even) .screen { transform: rotate(-2deg); }
 article:hover .screen { transform: rotate(0) scale(1.03); }
 .screen img { position: absolute; left: 0; top: 0; width: 101.2%; max-width: none; height: auto; transform: translateY(-17%); }
+.screen img.clean { width: 100%; transform: none; }
 
 .about { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 64px); padding: 0 var(--gutter); background: var(--sky); overflow: clip; }
 .thinker { position: relative; align-self: end; padding-top: 196px; }
